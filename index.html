@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Crumb Bakery</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="logo">Golden Crumb</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="subtitle">
+                Artisan Bakery
+            </span>
+
+            <h1>
+                Freshly Baked.
+                Beautifully Crafted.
+            </h1>
+
+            <p>
+                Premium breads, pastries and custom cakes made daily using traditional recipes and the finest ingredients.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="btn-primary open-menu-btn">
+                    View Menu
+                </button>
+
+                <button class="btn-secondary open-order-btn">
+                    Order Cake
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="signature-section">
+
+        <div class="section-heading">
+
+            <span>Our Specialties</span>
+
+            <h2>Signature Collection</h2>
+
+            <p>
+                Crafted daily using premium ingredients and traditional baking techniques.
+            </p>
+
+        </div>
+
+        <div class="signature-grid">
+
+            <div class="signature-card">
+
+                <img src="images/artisianbread.jpg" alt="Bread">
+
+                <div class="card-content">
+                    <h3>Artisan Bread</h3>
+                    <p>Freshly baked every morning.</p>
+                </div>
+
+            </div>
+
+            <div class="signature-card">
+
+                <img src="images/cake.jpg" alt="Cake">
+
+                <div class="card-content">
+                    <h3>Luxury Cakes</h3>
+                    <p>Designed for unforgettable celebrations.</p>
+                </div>
+
+            </div>
+
+            <div class="signature-card">
+
+                <img src="images/pastry.jpg" alt="Pastry">
+
+                <div class="card-content">
+                    <h3>Handmade Pastries</h3>
+                    <p>Buttery, flaky and irresistible.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div class="menu-modal">
+
+        <div class="menu-book">
+
+            <button class="close-menu">&times;</button>
+            <button class="prev-page">←</button>
+            <button class="next-page">→</button>
+
+            <div class="book-pages">
+
+                <!-- PAGE 1 -->
+                <div class="book-spread active">
+
+                    <div class="menu-page left-page">
+                        <h2>Artisan Breads</h2>
+                        <p>Sourdough - €3.50</p>
+                        <p>Baguette - €2.00</p>
+                        <p>Whole Wheat - €4.00</p>
+                    </div>
+
+                    <div class="menu-page right-page">
+                        <h2>Luxury Cakes</h2>
+                        <p>Chocolate Cake - €20</p>
+                        <p>Red Velvet - €25</p>
+                        <p>Cheesecake - €22</p>
+                    </div>
+
+                </div>
+
+                <!-- PAGE 2 -->
+                <div class="book-spread">
+
+                    <div class="menu-page left-page">
+                        <h2>Pastries</h2>
+                        <p>Croissant - €1.50</p>
+                        <p>Donut - €1.20</p>
+                        <p>Apple Pie - €3.00</p>
+                    </div>
+
+                    <div class="menu-page right-page">
+
+                        <h2>Drinks</h2>
+                        <p>Coffee - €2.50</p>
+                        <p>Tea - €2.00</p>
+                        <p>Hot Chocolate - €3.00</p>
+
+                        <div class="page-corner"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+     <div class="order-modal">
+
+            <div class="order-box">
+
+                <button class="close-order">&times;</button>
+
+                <h2>Order Your Cake 🍰</h2>
+
+                <form id="orderForm">
+
+                    <input type="text" id="orderName" placeholder="Your Name" required>
+
+                    <input type="text" id="cakeType" placeholder="Cake Type (e.g. Chocolate)" required>
+
+                    <input type="text" id="orderPhone" placeholder="Phone Number" oninput="this.value = this.value.replace(/[^0-9]/g, '');" required>
+
+                    <input type="text" id="pickupTime" placeholder="Pickup Time (e.g. 18:00)" required>
+
+                    <textarea id="orderMessage" placeholder="Extra Message" rows="4"></textarea>
+
+                    <button type="submit" class="btn-primary">Send Order</button>
+
+                </form>
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            Golden Crumb
+            <p>Artisan Bakery made with love & tradition.</p>
+        </div>
+
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>Monday - Friday: 07:00 - 19:00</p>
+            <p>Saturday: 08:00 - 18:00</p>
+            <p>Sunday: Closed</p>
+            <p class="note">Fresh bread baked daily at 06:00 AM</p>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>📍 Tirana, Albania</p>
+            <p>📞 +355 6X XXX XXX</p>
+            <p>✉️ info@goldencrumb.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Golden Crumb. All rights reserved.</p>
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

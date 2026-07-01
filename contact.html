@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Golden Crumb Bakery</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <header class="header">
+        <nav class="navbar">
+
+            <div class="logo">Golden Crumb</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+    </header>
+
+<!-- HERO -->
+<section class="page-hero">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you — order, ask or visit us anytime.</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-page">
+
+    <div class="contact-container">
+
+        <!-- LEFT INFO -->
+        <div class="contact-info reveal">
+
+            <h2>Get in Touch</h2>
+
+            <p>📍 Somewhere, somewhere</p>
+            <p>📞 X XXX XXX</p>
+            <p>✉️ X XXX XXX</p>
+
+            <h3>Opening Hours</h3>
+            <p>Mon - Fri: 07:00 - 19:00</p>
+            <p>Sat: 08:00 - 18:00</p>
+            <p>Sun: Closed</p>
+
+        </div>
+
+        <!-- RIGHT FORM -->
+        <form id="contactForm" class="contact-form reveal">
+
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="tel" id="number" placeholder="Your Phone Number" oninput="this.value = this.value.replace(/[^0-9]/g, '');" required>
+
+            <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- MAP SECTION (FAKE VISUAL) -->
+<section class="map-section">
+
+    <div class="map-box reveal">
+        <h2>Find Us</h2>
+        <p>Visit our bakery in the heart of Tirana</p>
+        <div class="map-embed">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d4384.38145132733!2d19.818967142150473!3d41.32484712235836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2s!4v1781958417236!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                width="100%"
+                height="350"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            Golden Crumb
+            <p>Artisan Bakery made with love & tradition.</p>
+        </div>
+
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>Mon - Fri: 07:00 - 19:00</p>
+            <p>Sat: 08:00 - 18:00</p>
+            <p>Sun: Closed</p>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>📍 Somewhere, somewhere</p>
+            <p>📞 X XXX XXX</p>
+            <p>✉️ X XXX XXX</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Golden Crumb. All rights reserved.</p>
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
